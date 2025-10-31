@@ -1,0 +1,89 @@
+<view class="detail-container">
+<view class="content"   bind:tap="authTap">
+
+
+
+
+
+
+
+
+<view class="detail-box">
+
+
+<view class="detail-item-box" >
+<view class="detail-item-label">寝室号：</view>
+<view class="detail-item-text">{{detailList.qinshihao}}</view>
+</view>
+<view class="detail-item-box" >
+<view class="detail-item-label">寝室类型：</view>
+<view class="detail-item-text">{{detailList.qinshileixing}}</view>
+</view>
+    <!-- ${column.loginUser}, qinshiweizhi,普-->
+<view class="detail-item-box" >
+<view class="detail-item-label">寝室位置：</view>
+<view class="detail-item-text">{{detailList.qinshiweizhi}}</view>
+</view>
+
+
+<view class="detail-item-box" >
+<view class="detail-item-label">签到时间：</view>
+<view class="detail-item-text">{{detailList.addtime}}</view>
+</view>
+<view class="detail-item-box" >
+<view class="detail-item-label">签到状态：</view>
+<view class="detail-item-text">{{detailList.qiandaozhuangtai}}</view>
+</view>
+    <!-- ${column.loginUser}, zhanghao,普-->
+<view class="detail-item-box" >
+<view class="detail-item-label">账号：</view>
+<view class="detail-item-text">{{detailList.zhanghao}}</view>
+</view>
+
+
+    <!-- ${column.loginUser}, xingming,普-->
+<view class="detail-item-box" >
+<view class="detail-item-label">姓名：</view>
+<view class="detail-item-text">{{detailList.xingming}}</view>
+</view>
+
+
+    <!-- ${column.loginUser}, xingbie,普-->
+<view class="detail-item-box" >
+<view class="detail-item-label">性别：</view>
+<view class="detail-item-text">{{detailList.xingbie}}</view>
+</view>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+</view>
+
+
+
+
+
+
+
+
+<view class="operate-box">
+
+
+    
+
+
+</view>
+
+</view>
+</view>

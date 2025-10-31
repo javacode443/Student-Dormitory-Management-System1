@@ -1,0 +1,109 @@
+<view class="detail-container">
+<view class="content"   bind:tap="authTap">
+
+
+
+
+
+
+
+
+
+
+<view class="detail-box">
+
+
+<view class="detail-item-box" >
+<view class="detail-item-label">寝室号：</view>
+<view class="detail-item-text">{{detailList.qinshihao}}</view>
+</view>
+<view class="detail-item-box" >
+<view class="detail-item-label">寝室类型：</view>
+<view class="detail-item-text">{{detailList.qinshileixing}}</view>
+</view>
+<view class="detail-item-box" >
+<view class="detail-item-label">寝室位置：</view>
+<view class="detail-item-text">{{detailList.qinshiweizhi}}</view>
+</view>
+<view class="detail-item-box" >
+<view class="detail-item-label">申请时间：</view>
+<view class="detail-item-text">{{detailList.addtime}}</view>
+</view>
+    <!-- ${column.loginUser}, zhanghao,普-->
+<view class="detail-item-box" >
+<view class="detail-item-label">账号：</view>
+<view class="detail-item-text">{{detailList.zhanghao}}</view>
+</view>
+
+
+    <!-- ${column.loginUser}, xingming,普-->
+<view class="detail-item-box" >
+<view class="detail-item-label">姓名：</view>
+<view class="detail-item-text">{{detailList.xingming}}</view>
+</view>
+
+
+    <!-- ${column.loginUser}, shouji,普-->
+<view class="detail-item-box" >
+<view class="detail-item-label">手机：</view>
+<view class="detail-item-text">{{detailList.shouji}}</view>
+</view>
+
+
+    <!-- ${column.loginUser}, xingbie,普-->
+<view class="detail-item-box" >
+<view class="detail-item-label">性别：</view>
+<view class="detail-item-text">{{detailList.xingbie}}</view>
+</view>
+
+
+
+
+
+
+<view  class="detail-item-box">
+<view class="detail-item-label">审核状态：</view>
+<view wx:if="{{detailList.sfsh=='是'}}" class="text" class="detail-item-text">通过</view>
+<view wx:if="{{detailList.sfsh=='否'}}" class="text" class="detail-item-text">不通过</view>
+<view wx:if="{{detailList.sfsh=='待审核'}}" class="text" class="detail-item-text">待审核</view>
+</view>
+<view class="detail-item-box">
+<view class="detail-item-label">回复内容</view>
+<view class="detail-item-text">{{detailList.shhf}}</view>
+</view>
+
+
+
+
+
+
+
+
+
+</view>
+
+
+
+
+
+
+
+
+<view class="operate-box">
+<button  class="common-btn"  wx:if="{{yonghuqiandaoShow}}"
+     data-info="yonghuqiandao,'是','',''" bind:tap="onAcrossTap" >
+签到
+</button>
+    <button  class="common-btn"  wx:if="{{!yonghuqiandaoShow}}"
+             data-info="yonghuqiandao,'是','',''" bind:tap="onAcrossTap" >
+        签到
+    </button>
+
+
+    
+
+
+</view>
+
+</view>
+</view>

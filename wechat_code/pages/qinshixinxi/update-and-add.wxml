@@ -1,0 +1,126 @@
+
+<view class="update-container">
+ <view class="content">
+     <view class="form-box">
+
+    <!-- 无   qinshihao 普  -->
+    <view class="item-box">
+        <view class="item-label">寝室号</view>
+        <input  class="item-input"
+
+
+
+
+
+
+                type="text"  disabled="{{ro.qinshihao==true}}"  placeholder="寝室号" model:value="{{qinshihao}}" />
+    </view>
+
+<view class="item-box"    bindtap="uploadqinshitupian">
+    <view   class="item-label">寝室图片</view>
+    <image  src="{{qinshitupianPath?qinshitupianPath:imgIcon}}" mode="aspectFill"  class="item-img"></image>
+</view>
+<view class="item-box">
+    <view class="item-label" >寝室类型</view>
+    <picker   class="down-item-picker"     bindchange="qinshileixingChange" value="{{qinshileixingIndex}}"  range="{{qinshileixingList}}">
+                <view class="down-item-picker-text">
+                    {{qinshileixingIndex||qinshileixingIndex==0?qinshileixingList[qinshileixingIndex]:"请选择寝室类型"}}
+                </view>
+    </picker>
+</view>
+
+    <!-- 无   qinshiweizhi 普  -->
+    <view class="item-box">
+        <view class="item-label">寝室位置</view>
+        <input  class="item-input"
+
+
+
+
+
+
+                type="text"  disabled="{{ro.qinshiweizhi==true}}"  placeholder="寝室位置" model:value="{{qinshiweizhi}}" />
+    </view>
+
+
+    <!-- 无   kezhurenshu 普  -->
+    <view class="item-box">
+        <view class="item-label">可住人数</view>
+        <input  class="item-input"
+
+
+
+
+
+
+                type="text"  disabled="{{ro.kezhurenshu==true}}"  placeholder="可住人数" model:value="{{kezhurenshu}}" />
+    </view>
+
+
+    <!-- 无   chuangweishu 普  -->
+    <view class="item-box">
+        <view class="item-label">床位数</view>
+        <input  class="item-input"
+
+
+
+
+
+
+                type="text"  disabled="{{ro.chuangweishu==true}}"  placeholder="床位数" model:value="{{chuangweishu}}" />
+    </view>
+
+
+    <!-- 无   yizhurenshu 普  -->
+    <view class="item-box">
+        <view class="item-label">已住人数</view>
+        <input  class="item-input"
+
+
+
+
+
+
+                type="text"  disabled="{{ro.yizhurenshu==true}}"  placeholder="已住人数" model:value="{{yizhurenshu}}" />
+    </view>
+
+
+    <!-- 无   storeupnum 普  -->
+    <view class="item-box">
+        <view class="item-label">收藏数量</view>
+        <input  class="item-input"
+
+
+
+
+
+
+                type="text"  disabled="{{ro.storeupnum==true}}"  placeholder="收藏数量" model:value="{{storeupnum}}" />
+    </view>
+
+<view class="item-box"  >
+    <view class="item-label">寝室设施</view>
+
+    <textarea model:value="{{qinshisheshi}}" placeholder="寝室设施"     data-info="{{qinshisheshi}}" maxlength="300" id="qinshisheshi"></textarea>
+</view>
+
+<view class="item-box"  >
+    <view class="item-label">寝室规定</view>
+
+    <textarea model:value="{{qinshiguiding}}" placeholder="寝室规定"     data-info="{{qinshiguiding}}" maxlength="300" id="qinshiguiding"></textarea>
+</view>
+
+     </view>
+
+
+     <view class="btn-box">
+
+
+
+  <button     class="submit-btn" bindtap="submit">提交</button>
+     </view>
+
+
+    </view>
+
+</view>

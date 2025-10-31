@@ -1,0 +1,117 @@
+
+<view class="update-container">
+ <view class="content">
+     <view class="form-box">
+
+    <!-- 无   qinshihao 普  -->
+    <view class="item-box">
+        <view class="item-label">寝室号</view>
+        <input  class="item-input"
+
+
+
+
+
+
+                type="text"  disabled="{{ro.qinshihao==true}}"  placeholder="寝室号" model:value="{{qinshihao}}" />
+    </view>
+
+
+    <!-- 无   qinshileixing 普  -->
+    <view class="item-box">
+        <view class="item-label">寝室类型</view>
+        <input  class="item-input"
+
+
+
+
+
+
+                type="text"  disabled="{{ro.qinshileixing==true}}"  placeholder="寝室类型" model:value="{{qinshileixing}}" />
+    </view>
+
+
+    <!-- 无   qinshiweizhi 普  -->
+    <view class="item-box">
+        <view class="item-label">寝室位置</view>
+        <input  class="item-input"
+
+
+
+
+
+
+                type="text"  disabled="{{ro.qinshiweizhi==true}}"  placeholder="寝室位置" model:value="{{qinshiweizhi}}" />
+    </view>
+
+    <view class="item-box"  >
+        <view class="item-label">签到时间</view>
+        <view class="down-item-picker"  bindtap="onqiandaoshijianTap">
+            <view class="down-item-picker-text">         {{qiandaoshijian}}</view>
+        </view>
+    </view>
+    <com-date isShowPicker="{{showqiandaoshijian}}" bind:dateHandler="qiandaoshijianTap"></com-date>
+<view class="item-box">
+    <view class="item-label" >签到状态</view>
+    <picker   class="down-item-picker"   disabled="true"   bindchange="qiandaozhuangtaiChange" value="{{qiandaozhuangtaiIndex}}"  range="{{qiandaozhuangtaiList}}">
+                <view class="down-item-picker-text">
+                    {{qiandaozhuangtaiIndex||qiandaozhuangtaiIndex==0?qiandaozhuangtaiList[qiandaozhuangtaiIndex]:"请选择签到状态"}}
+                </view>
+    </picker>
+</view>
+
+    <!-- 无   zhanghao 普  -->
+    <view class="item-box">
+        <view class="item-label">账号</view>
+        <input  class="item-input"
+
+
+
+
+
+
+                type="text"  disabled="{{ro.zhanghao==true}}"  placeholder="账号" model:value="{{zhanghao}}" />
+    </view>
+
+
+    <!-- 无   xingming 普  -->
+    <view class="item-box">
+        <view class="item-label">姓名</view>
+        <input  class="item-input"
+
+
+
+
+
+
+                type="text"  disabled="{{ro.xingming==true}}"  placeholder="姓名" model:value="{{xingming}}" />
+    </view>
+
+
+    <!-- 无   xingbie 普  -->
+    <view class="item-box">
+        <view class="item-label">性别</view>
+        <input  class="item-input"
+
+
+
+
+
+
+                type="text"  disabled="{{ro.xingbie==true}}"  placeholder="性别" model:value="{{xingbie}}" />
+    </view>
+
+     </view>
+
+
+     <view class="btn-box">
+
+
+
+  <button     class="submit-btn" bindtap="submit">提交</button>
+     </view>
+
+
+    </view>
+
+</view>

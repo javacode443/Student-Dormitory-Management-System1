@@ -1,0 +1,123 @@
+
+<view class="update-container">
+ <view class="content">
+     <view class="form-box">
+
+    <!-- 无   qinshihao 普  -->
+    <view class="item-box">
+        <view class="item-label">寝室号</view>
+        <input  class="item-input"
+
+
+
+
+
+
+                type="text"  disabled="{{ro.qinshihao==true}}"  placeholder="寝室号" model:value="{{qinshihao}}" />
+    </view>
+
+
+    <!-- 无   qinshileixing 普  -->
+    <view class="item-box">
+        <view class="item-label">寝室类型</view>
+        <input  class="item-input"
+
+
+
+
+
+
+                type="text"  disabled="{{ro.qinshileixing==true}}"  placeholder="寝室类型" model:value="{{qinshileixing}}" />
+    </view>
+
+
+    <!-- 无   qinshiweizhi 普  -->
+    <view class="item-box">
+        <view class="item-label">寝室位置</view>
+        <input  class="item-input"
+
+
+
+
+
+
+                type="text"  disabled="{{ro.qinshiweizhi==true}}"  placeholder="寝室位置" model:value="{{qinshiweizhi}}" />
+    </view>
+
+    <view class="item-box"  >
+        <view class="item-label">申请时间</view>
+        <view class="down-item-picker"  bindtap="onshenqingshijianTap">
+            <view class="down-item-picker-text">         {{shenqingshijian}}</view>
+        </view>
+    </view>
+    <com-date isShowPicker="{{showshenqingshijian}}" bind:dateHandler="shenqingshijianTap"></com-date>
+
+    <!-- 无   zhanghao 普  -->
+    <view class="item-box">
+        <view class="item-label">账号</view>
+        <input  class="item-input"
+
+
+
+
+
+
+                type="text"  disabled="{{ro.zhanghao==true}}"  placeholder="账号" model:value="{{zhanghao}}" />
+    </view>
+
+
+    <!-- 无   xingming 普  -->
+    <view class="item-box">
+        <view class="item-label">姓名</view>
+        <input  class="item-input"
+
+
+
+
+
+
+                type="text"  disabled="{{ro.xingming==true}}"  placeholder="姓名" model:value="{{xingming}}" />
+    </view>
+
+
+    <!-- 无   shouji 普  -->
+    <view class="item-box">
+        <view class="item-label">手机</view>
+        <input  class="item-input"
+
+
+
+
+
+
+                type="text"  disabled="{{ro.shouji==true}}"  placeholder="手机" model:value="{{shouji}}" />
+    </view>
+
+
+    <!-- 无   xingbie 普  -->
+    <view class="item-box">
+        <view class="item-label">性别</view>
+        <input  class="item-input"
+
+
+
+
+
+
+                type="text"  disabled="{{ro.xingbie==true}}"  placeholder="性别" model:value="{{xingbie}}" />
+    </view>
+
+     </view>
+
+
+     <view class="btn-box">
+
+
+
+  <button     class="submit-btn" bindtap="submit">提交</button>
+     </view>
+
+
+    </view>
+
+</view>
